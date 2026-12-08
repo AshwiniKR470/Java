@@ -54,6 +54,34 @@ public class ArrayLists {
 	    System.out.println(Numbers);
 	    System.out.println(Numbers.getClass().getName());
 	    
+	    //Sort an ArrayList of Strings alphabetically in ascending order:
+	    Collections.sort(cars);  // Sort cars
+
+	    for (String i : cars) {
+	      System.out.println(i);
+	    }
+	    
+	    //Sort an ArrayList of Integers numerically in ascending order:
+	   
+	    Collections.sort(myNumbers);  // Sort myNumbers
+
+	    for (int i : myNumbers) {
+	      System.out.println(i);
+	    }
+	    
+	    //sort an ArrayList of Strings alphabetically in reverse/descending order:
+	    Collections.sort(cars, Collections.reverseOrder()); // Sort cars
+
+	    for (String i : cars) {
+	      System.out.println(i);
+	    }
+	    //Sort an ArrayList of Integers numerically in reverse/descending order:
+	    Collections.sort(myNumbers, Collections.reverseOrder()); // Sort myNumbers
+
+	    for (int i : myNumbers) {
+	      System.out.println(i);
+	    }
+	    
 	}
 
 }
